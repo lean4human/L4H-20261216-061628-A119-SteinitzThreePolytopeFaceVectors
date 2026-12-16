@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "b3ac69c0d5f7affae437148470ba759779a21ef2ba8f3892ce213354fd4dac0b",
-      "source": {
-        "revision": "8ac2a1bc575232483de014e1b2ca8357e05f7819",
-        "path": "README.md",
-        "sha256": "b4dd9993d479a4451b71604ae6a1925cbb1d570e8cfa40fb63d861a37bd6ab67",
-        "authors": [
-          "Ernst Steinitz"
-        ],
-        "locator": "Open Problem Garden, node 316, Discussion, Steinitz characterization",
-        "prior_credit": "Ernst Steinitz characterized the triples in 1906. Ziegler records the theorem and its extremal cases."
-      },
       "reading": {
         "en": {
           "statement": "A triple $(v,e,f)$ of nonnegative integers occurs as the vertex, edge and facet counts of a convex three-polytope exactly when $v+f=e+2$, $f+4\\le 2v$ and $v+4\\le 2f$.",
@@ -35,7 +23,43 @@
           "title": "Steinitz 的三维面数刻画",
           "value": "逆向须对每个满足条件的三元组构造凸多胞体。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The inequalities force both outer counts to be at least four.",
+        "correspondence": {
+          "conclusion": "Existence is equivalent to the conjunction of all three constraints.",
+          "correspondence": "Moving subtractions across the equalities and inequalities avoids truncated subtraction on naturals.",
+          "definitions": "A face is represented by the full subset of generators on a supporting plane. Every proper face of a polytope is exposed. Its generators span that face by convex combinations, so distinct faces give distinct subsets even with redundant generators. The dimension is the dimension of the span of differences. The three counts use dimensions zero, one and two.",
+          "hypotheses": "All finite generating sets are allowed.",
+          "reviewer": "site-review-NCGDrV4PyK7IobOIXouRrFbuU_zdxlVUIm46Pqerqv8",
+          "scope": "This concerns face numbers alone.",
+          "source_statement": "A triple $(v,e,f)$ of nonnegative integers occurs as the vertex, edge and facet counts of a convex three-polytope exactly when $v+f=e+2$, $f+4\\le 2v$ and $v+4\\le 2f$."
+        },
+        "dependencies": "The necessary and sufficient conditions are asserted together.",
+        "domains": "Nonnegative integer triples and full dimensional convex hulls in real three-space.",
+        "evidence": {
+          "audit_sha256": "6e7a6f59b48b129e58e3ca4c8e2ea53f373ee06c1d64b44b0fa00bfd26c30f43",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4b4b4c572aa74bba5de3f403f99a4a2d549c3b13f581b07cb9712c28e1b829b2"
+        },
+        "nonvacuity": "A tetrahedron gives (4,6,4).",
+        "preparer": "site-publication-8ac2a1bc575232483de014e1b2ca8357e05f7819",
+        "reviewer": "site-review-NCGDrV4PyK7IobOIXouRrFbuU_zdxlVUIm46Pqerqv8",
+        "source_sha256": "b4dd9993d479a4451b71604ae6a1925cbb1d570e8cfa40fb63d861a37bd6ab67",
+        "target_digest": "b3ac69c0d5f7affae437148470ba759779a21ef2ba8f3892ce213354fd4dac0b"
+      },
+      "source": {
+        "authors": [
+          "Ernst Steinitz"
+        ],
+        "locator": "Open Problem Garden, node 316, Discussion, Steinitz characterization",
+        "path": "README.md",
+        "prior_credit": "Ernst Steinitz characterized the triples in 1906. Ziegler records the theorem and its extremal cases.",
+        "revision": "8ac2a1bc575232483de014e1b2ca8357e05f7819",
+        "sha256": "b4dd9993d479a4451b71604ae6a1925cbb1d570e8cfa40fb63d861a37bd6ab67"
+      },
+      "state": "ready",
+      "target_digest": "b3ac69c0d5f7affae437148470ba759779a21ef2ba8f3892ce213354fd4dac0b"
     }
   }
 }
