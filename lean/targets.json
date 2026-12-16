@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-061628-A119-SteinitzThreePolytopeFaceVectors",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "b3ac69c0d5f7affae437148470ba759779a21ef2ba8f3892ce213354fd4dac0b",
+      "source": {
+        "revision": "8ac2a1bc575232483de014e1b2ca8357e05f7819",
+        "path": "README.md",
+        "sha256": "b4dd9993d479a4451b71604ae6a1925cbb1d570e8cfa40fb63d861a37bd6ab67",
+        "authors": [
+          "Ernst Steinitz"
+        ],
+        "locator": "Open Problem Garden, node 316, Discussion, Steinitz characterization",
+        "prior_credit": "Ernst Steinitz characterized the triples in 1906. Ziegler records the theorem and its extremal cases."
+      },
+      "reading": {
+        "en": {
+          "statement": "A triple $(v,e,f)$ of nonnegative integers occurs as the vertex, edge and facet counts of a convex three-polytope exactly when $v+f=e+2$, $f+4\\le 2v$ and $v+4\\le 2f$.",
+          "title": "Steinitz’s characterization of face counts in dimension three",
+          "value": "The reverse implication requires building a convex polytope for every admissible triple."
+        },
+        "zh": {
+          "statement": "非负整数三元组 $(v,e,f)$ 能实现为某个凸三维多胞体的顶点数、边数和面数，当且仅当 $v+f=e+2$、$f+4\\le 2v$ 且 $v+4\\le 2f$。",
+          "title": "Steinitz 的三维面数刻画",
+          "value": "逆向须对每个满足条件的三元组构造凸多胞体。"
+        }
+      }
+    }
+  }
 }
