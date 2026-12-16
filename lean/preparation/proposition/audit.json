@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The tetrahedron has counts four, six and four and attains both bounds.",
+      "clause": "realization",
+      "conclusion": "A triple is realizable precisely when the three arithmetic constraints hold together.",
+      "definitions": "The existential finite set realizes the three specified counts.",
+      "dependencies": "Finite exposed face counts distinguish dimensions zero, one and two.",
+      "hypotheses": "The realization must span three affine dimensions.",
+      "nonvacuity": "A coordinate simplex gives an actual hull with full affine dimension.",
+      "quantifiers": "Each natural triple is tested in both directions.",
+      "scope_and_credit": "The three conditions agree with item one on page 626 of math/0208073v2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The tetrahedron has counts four, six and four and attains both bounds.",
+      "clause": "euler",
+      "conclusion": "The Euler relation determines the number of edges from the two other counts.",
+      "definitions": "Adding the two outer counts gives the edge count plus two.",
+      "dependencies": "Finite exposed face counts distinguish dimensions zero, one and two.",
+      "hypotheses": "The realization must span three affine dimensions.",
+      "nonvacuity": "A coordinate simplex gives an actual hull with full affine dimension.",
+      "quantifiers": "Each natural triple is tested in both directions.",
+      "scope_and_credit": "The three conditions agree with item one on page 626 of math/0208073v2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The tetrahedron has counts four, six and four and attains both bounds.",
+      "clause": "facets",
+      "conclusion": "At fixed vertex count the facet count cannot exceed twice the vertex count less four.",
+      "definitions": "The number of facets plus four cannot exceed twice the vertex count.",
+      "dependencies": "Finite exposed face counts distinguish dimensions zero, one and two.",
+      "hypotheses": "The realization must span three affine dimensions.",
+      "nonvacuity": "A coordinate simplex gives an actual hull with full affine dimension.",
+      "quantifiers": "Each natural triple is tested in both directions.",
+      "scope_and_credit": "The three conditions agree with item one on page 626 of math/0208073v2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The tetrahedron has counts four, six and four and attains both bounds.",
+      "clause": "vertices",
+      "conclusion": "At fixed facet count the vertex count cannot exceed twice the facet count less four.",
+      "definitions": "The dual bound puts the vertex count plus four below twice the facet count.",
+      "dependencies": "Finite exposed face counts distinguish dimensions zero, one and two.",
+      "hypotheses": "The realization must span three affine dimensions.",
+      "nonvacuity": "A coordinate simplex gives an actual hull with full affine dimension.",
+      "quantifiers": "Each natural triple is tested in both directions.",
+      "scope_and_credit": "The three conditions agree with item one on page 626 of math/0208073v2.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4b4b4c572aa74bba5de3f403f99a4a2d549c3b13f581b07cb9712c28e1b829b2",
+  "repository": "lean4human/L4H-20261216-061628-A119-SteinitzThreePolytopeFaceVectors",
+  "reviewer_operation": "site-review-NCGDrV4PyK7IobOIXouRrFbuU_zdxlVUIm46Pqerqv8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Both directions are retained. Moving the subtractions across the equalities and inequalities avoids truncation on naturals. The three conditions match item one on page 626 of math/0208073v2.",
+  "source_digest": "b4dd9993d479a4451b71604ae6a1925cbb1d570e8cfa40fb63d861a37bd6ab67",
+  "target_id": "proposition"
+}
